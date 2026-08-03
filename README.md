@@ -8,8 +8,6 @@
 Passionate Full Stack Developer focused on building scalable SaaS applications, AI-powered platforms, and modern web experiences.
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Almas-k-13&style=for-the-badge&color=0e75b6"/>
-
 </div>
 
 ---
