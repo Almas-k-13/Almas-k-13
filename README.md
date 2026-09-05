@@ -243,6 +243,95 @@ A task management platform designed to help organizations manage employees, assi
 
 ---
 
+---
+
+# 🏆 Certifications
+
+<div align="center">
+
+### 📜 IBM SkillsBuild Certifications
+
+Professional certifications earned through IBM SkillsBuild, covering
+Artificial Intelligence, Cybersecurity, Web Development, and modern programming practices.
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🤖 Getting Started with Artificial Intelligence
+
+<img src="./public/certificates/ibm-ai.jpg" width="90%"/>
+
+**IBM SkillsBuild**
+
+📅 Issued: **29 Jul 2026**
+
+🔗 [Verify Credential](https://www.credly.com/badges/1494f135-452f-4c5d-81b6-c036c7bc83ef)
+
+</td>
+
+<td width="50%" align="center">
+
+### 🛡️ Getting Started with Cybersecurity
+
+<img src="./public/certificates/ibm-cybersecurity.jpg" width="90%"/>
+
+**IBM SkillsBuild**
+
+📅 Issued: **02 Aug 2026**
+
+🔗 [Verify Credential](https://www.credly.com/badges/12eddf99-e16e-4af2-9e03-6db12a8a498a)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 💻 Web Development Fundamentals
+
+<img src="./public/certificates/ibm-web-development-fundamentals.png" width="90%"/>
+
+**IBM SkillsBuild**
+
+📅 Issued: **03 Sep 2026**
+
+🔗 [Verify Credential](https://www.credly.com/badges/833dbd9e-e87e-4e59-92ef-572f58d1b414)
+
+</td>
+
+<td width="50%" align="center">
+
+### 🧠 Lab: Troubleshoot Your Code Using IBM Bob
+
+<img src="./public/certificates/ibm-bob.png" width="90%"/>
+
+**IBM SkillsBuild**
+
+📅 Issued: **29 Jul 2026**
+
+🏅 IBM SkillsBuild Completion Certificate
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### 🚀 Continuous Learning
+
+**Learning • Building • Improving**
+
+</div>
+
+---
+
 # 📊 Development Focus
 
 <div align="center">
